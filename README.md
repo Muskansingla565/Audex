@@ -81,16 +81,13 @@ npm start
 
 ---
 
-## 📸 Screenshots
+🚀 Getting Started
 
-![Home](images/home.png)
+Prerequisites
+->Node.js
+->Java (Spring Boot)
+->MySQL
+Clone the repository
+git clone https://github.com/yourusername/audex.git
 
----
-
-## 👨‍💻 Author
-
-**Muskan Singla**
-
-LinkedIn: https://linkedin.com/in/your-profile
-
-GitHub: https://github.com/yourusername
+cd audex
