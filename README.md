@@ -81,13 +81,19 @@ npm start
 
 ---
 
-🚀 Getting Started
+# 🚀 Getting Started
 
-Prerequisites
-->Node.js
-->Java (Spring Boot)
-->MySQL
-Clone the repository
+## Prerequisites
+
+Before running the project, make sure you have the following installed:
+
+- Node.js
+- Java (Spring Boot)
+- MySQL
+
+## Clone the Repository
+
+```bash
 git clone https://github.com/yourusername/audex.git
-
 cd audex
+```
