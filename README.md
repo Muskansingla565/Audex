@@ -94,6 +94,6 @@ Before running the project, make sure you have the following installed:
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/audex.git
+git clone https://github.com/muskansingla565/audex.git
 cd audex
 ```
